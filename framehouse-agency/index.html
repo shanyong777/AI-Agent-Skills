@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Framehouse - Web Design and Deployment Studio</title>
+    <meta
+      name="description"
+      content="Fast, conversion-focused websites designed, built, and deployed for small businesses in five days. Custom domains, SSL, and analytics included."
+    />
+    <meta property="og:title" content="Framehouse - Web Design and Deployment Studio" />
+    <meta
+      property="og:description"
+      content="We design, build, and deploy fast websites for small businesses with domains, hosting, and analytics handled completely."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preload" as="image" href="/images/hero-studio.jpg" />
+    <script>
+      (function () {
+        var saved = localStorage.getItem('framehouse-theme');
+        if (saved !== 'light') {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
